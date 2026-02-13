@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    
+      <title>Contact Us</title>
+      <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: lch(90.31% 13.85 220.78);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .form-container {
+            background: hwb(210 95% 4%);
+            padding: 25px;
+            border-radius: 8px;
+            width: 350px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        textarea {
+            resize: none;
+            height: 80px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: lab(53.67% 17.07 -68.19);
+            border: none;
+            color: hwb(241 2% 7%);
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: hsl(0, 85%, 59%);
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Contact Us</h2>
+    Full Name
+        <input type="text" name="name" placeholder="Enter your name" required>
+    Email Address
+        <input type="email" name="email" placeholder="Enter your email" required>
+    Phone no.
+        <input type="mobile no." name="phone" placeholder="Enter your phone number" required>
+    City
+        <input type="city" name="city" placeholder="Enter your city" required>
+    Subject
+        <input type="text" name="subject" placeholder="Enter subject" required>
+    Message
+        <textarea name="message" placeholder="Enter your message" required></textarea>
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>
